@@ -81,6 +81,6 @@ Every time you mark a job as applied, a row is added to `APPLICATIONS.md`:
 
 | Company | Role | Generated | Applied | Resume | JD |
 |---------|------|-----------|---------|--------|----|
-| Acme | Senior AI Engineer | 2026-06-19 | 2026-06-19 | [Resume](applications/acme_.../resume.pdf) | [JD](applications/acme_.../jd.txt) |
+| ABC Company | Senior AI Engineer | 2026-06-19 | 2026-06-19 | [Resume](...) | [JD](...) |
 
 Push to GitHub to view it as a rendered table.
